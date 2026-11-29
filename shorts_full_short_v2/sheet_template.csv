@@ -1,0 +1,2 @@
+job_id,topic,image_filename,motion_prompt,status,comfy_prompt_id,video_path,review_decision,youtube_url
+saturn-test-002,Saturn's rings,gemini-nano-banana-01.png,"Slow cinematic camera motion past Saturn, consistent rings, subtle parallax, documentary realism, no text",READY,,,,

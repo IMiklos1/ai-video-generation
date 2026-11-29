@@ -1,0 +1,95 @@
+{
+  "id": "why_did_the_roman_empire_fall_20261129_194312",
+  "topic": "Why did the Roman Empire fall?",
+  "title": "The Fall of the Roman Empire: A Tale of Decline",
+  "narration": "For centuries, the Roman Empire stood as a colossus. But why did it fall? It wasn't just one event, but a series of complex factors. From economic troubles to military overreach, the empire faced challenges that it could not overcome. In the end, it was a combination of internal strife and external pressures that led to its downfall.",
+  "tts_rate": 1,
+  "fact_check_status": "UNVERIFIED - review before publishing",
+  "source_notes": "",
+  "scenes": [
+    {
+      "id": "01",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_01.png",
+      "image_prompt": "A grand Roman forum with columns and arches under a clear sky, symbolizing the empire's former glory.",
+      "motion_prompt": "Fade in from black to the forum scene."
+    },
+    {
+      "id": "02",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_02.png",
+      "image_prompt": "A map of the Roman Empire at its height, with its vast territories highlighted in green.",
+      "motion_prompt": "Pan across the map, zooming in on the empire's borders."
+    },
+    {
+      "id": "03",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_03.png",
+      "image_prompt": "A close-up of a Roman coin with the emperor's face, showing wear and tear.",
+      "motion_prompt": "Zoom in on the coin, then slowly pull back."
+    },
+    {
+      "id": "04",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_04.png",
+      "image_prompt": "A scene of a bustling Roman marketplace with merchants and customers, now showing signs of decay and abandonment.",
+      "motion_prompt": "Pan across the market, showing the contrast between past and present."
+    },
+    {
+      "id": "05",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_05.png",
+      "image_prompt": "A depiction of Roman legions marching, then a scene of them in retreat, showing the decline in military discipline and effectiveness.",
+      "motion_prompt": "Cut from the advancing legions to the retreating ones, emphasizing the change."
+    },
+    {
+      "id": "06",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_06.png",
+      "image_prompt": "A map showing the spread of the Huns and other barbarian tribes, encroaching on Roman territories.",
+      "motion_prompt": "Zoom in on the map, highlighting the encroaching tribes."
+    },
+    {
+      "id": "07",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_07.png",
+      "image_prompt": "A scene of a Roman emperor addressing a crowd, then a scene of him being overthrown by a general.",
+      "motion_prompt": "Cut from the emperor's speech to the general's coup, showing the shift in power."
+    },
+    {
+      "id": "08",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_08.png",
+      "image_prompt": "A depiction of the sack of Rome by the Visigoths, with burning buildings and fleeing people.",
+      "motion_prompt": "Pan across the burning buildings, then zoom out to show the chaos."
+    },
+    {
+      "id": "09",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_09.png",
+      "image_prompt": "A close-up of a crumbling Roman statue, symbolizing the decline of the empire's grandeur.",
+      "motion_prompt": "Zoom in on the statue, then slowly pull back."
+    },
+    {
+      "id": "10",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_10.png",
+      "image_prompt": "A map of the divided Roman Empire, with the Western and Eastern halves shown separately.",
+      "motion_prompt": "Zoom in on the map, highlighting the division."
+    },
+    {
+      "id": "11",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_11.png",
+      "image_prompt": "A scene of the fall of the Western Roman Empire, with the last emperor being deposed.",
+      "motion_prompt": "Cut to the emperor being deposed, showing the final act of the empire's decline."
+    },
+    {
+      "id": "12",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_12.png",
+      "image_prompt": "A close-up of a map with the Eastern Roman Empire (Byzantine Empire) continuing, symbolizing the survival of the empire in another form.",
+      "motion_prompt": "Zoom in on the map, highlighting the continuation of the empire."
+    },
+    {
+      "id": "13",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_13.png",
+      "image_prompt": "A final scene of a modern city with a Romanesque building, symbolizing the lasting influence of the Roman Empire.",
+      "motion_prompt": "Fade to the modern city, showing the enduring legacy of the empire."
+    },
+    {
+      "id": "14",
+      "image_filename": "why_did_the_roman_empire_fall_20261129_194312_14.png",
+      "image_prompt": "A close-up of the Roman numeral 'V' (5), symbolizing the end of the Western Roman Empire in 476 AD.",
+      "motion_prompt": "Zoom in on the 'V', then slowly pull back."
+    }
+  ]
+}

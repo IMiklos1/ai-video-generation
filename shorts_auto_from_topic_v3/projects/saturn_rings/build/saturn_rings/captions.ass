@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,68,&H00FFFFFF,&H0000FFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,5,1,2,80,80,285,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.11,Default,,0,0,0,,Saturn's rings are\Ndisappearing.
+Dialogue: 0,0:00:02.11,0:00:03.99,Default,,0,0,0,,Not tomorrow, but on a\Ncosmic
+Dialogue: 0,0:00:03.99,0:00:05.64,Default,,0,0,0,,clock, surprisingly\Nfast.
+Dialogue: 0,0:00:05.64,0:00:07.75,Default,,0,0,0,,Those glowing bands\Naren't solid.
+Dialogue: 0,0:00:07.75,0:00:10.02,Default,,0,0,0,,They're billions of icy\Npieces, some
+Dialogue: 0,0:00:10.02,0:00:12.30,Default,,0,0,0,,smaller than sand, all\Norbiting the
+Dialogue: 0,0:00:12.30,0:00:15.11,Default,,0,0,0,,planet. Saturn's gravity\Nand magnetic field
+Dialogue: 0,0:00:15.11,0:00:16.76,Default,,0,0,0,,pull some of that ice\Ninto
+Dialogue: 0,0:00:16.76,0:00:18.40,Default,,0,0,0,,its atmosphere like\Nrain.
+Dialogue: 0,0:00:18.40,0:00:21.14,Default,,0,0,0,,Scientists estimate the\Nrings could fade
+Dialogue: 0,0:00:21.14,0:00:22.95,Default,,0,0,0,,away in the next few\Nhundred
+Dialogue: 0,0:00:22.95,0:00:24.98,Default,,0,0,0,,million years. We're\Nlucky to see
+Dialogue: 0,0:00:24.98,0:00:25.30,Default,,0,0,0,,them.

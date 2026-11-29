@@ -1,0 +1,110 @@
+{
+  "id": "saturn_rings",
+  "title": "Saturn's Rings Are Disappearing",
+  "narration": "Saturn's rings are disappearing. Not tomorrow, but on a cosmic clock, surprisingly fast. Those glowing bands aren't solid. They're billions of icy pieces, some smaller than sand, all orbiting the planet. Saturn's gravity and magnetic field pull some of that ice into its atmosphere like rain. Scientists estimate the rings could fade away in the next few hundred million years. We're lucky to see them.",
+  "tts_rate": 1,
+  "sources": [
+    "https://science.nasa.gov/solar-system/planets/saturn/rings-of-saturn/nasa-research-reveals-saturn-is-losing-its-rings-at-worst-case-scenario-rate/",
+    "https://www.nasa.gov/centers-and-facilities/ames/nasa-ames-astrogram-may-june-2023/"
+  ],
+  "scenes": [
+    {
+      "id": "01",
+      "image_filename": "saturn_rings_01.png",
+      "image_prompt": "Vertical 9:16 cinematic space documentary still. Beautiful realistic Saturn with detailed icy rings filling 65 percent of frame, dramatic sunlight, deep black space with natural subtle stars, no writing, no logos.",
+      "motion_prompt": "A cinematic spacecraft camera sweeps slowly toward Saturn, subtle visible parallax in the rings, stable planet anatomy, realistic lighting, no cuts, no text.",
+      "generated_input_name": "saturn_rings_01.png"
+    },
+    {
+      "id": "02",
+      "image_filename": "saturn_rings_02.png",
+      "image_prompt": "Vertical 9:16 realistic Saturn with its rings seen nearly edge-on from a spacecraft, a thin bright line across the golden planet, scientific documentary lighting, no text.",
+      "motion_prompt": "The camera gently changes altitude, revealing Saturn's nearly edge-on rings, steady geometry, documentary realism, no text.",
+      "generated_input_name": "saturn_rings_02.png"
+    },
+    {
+      "id": "03",
+      "image_filename": "saturn_rings_03.png",
+      "image_prompt": "Vertical 9:16 NASA-style astronomical artist illustration, huge sweeping Saturn ring system seen from high above the ring plane, detailed icy bands, realistic sunlit golden gas giant, no text.",
+      "motion_prompt": "Slow cinematic sideways drift across the giant ring plane, stable ring structure, natural shadow and stars, no text.",
+      "generated_input_name": "saturn_rings_03.png"
+    },
+    {
+      "id": "04",
+      "image_filename": "saturn_rings_04.png",
+      "image_prompt": "Vertical 9:16 scientifically inspired macro view inside Saturn's rings, countless separately orbiting irregular water ice chunks and tiny ice grains against deep space, Saturn far behind, documentary realism, no text.",
+      "motion_prompt": "Camera flies slowly between floating icy ring particles, foreground and background move at different speeds, realistic physical motion, no collisions, no text.",
+      "generated_input_name": "saturn_rings_04.png"
+    },
+    {
+      "id": "05",
+      "image_filename": "saturn_rings_05.png",
+      "image_prompt": "Vertical 9:16 realistic close camera shot of a rough translucent irregular water-ice boulder among smaller ice fragments in Saturn's rings, vast curve of Saturn behind it, no labels, no text.",
+      "motion_prompt": "Gentle forward camera tracking past the ice boulder, clear parallax with more distant fragments, no morphing, no text.",
+      "generated_input_name": "saturn_rings_05.png"
+    },
+    {
+      "id": "06",
+      "image_filename": "saturn_rings_06.png",
+      "image_prompt": "Vertical 9:16 spectacular wide scientific documentary shot showing millions of tiny bright ice particles forming Saturn's separated rings, sunlight glinting on particles, planet visible below, no text.",
+      "motion_prompt": "Smooth lateral glide above the ring particles while Saturn remains stable in the background, rich visible depth, no text.",
+      "generated_input_name": "saturn_rings_06.png"
+    },
+    {
+      "id": "07",
+      "image_filename": "saturn_rings_07.png",
+      "image_prompt": "Vertical 9:16 high-detail realistic Saturn rings close-up from above, thin gaps and bands made of icy fragments, soft golden sunlight, vast surrounding darkness, no writing.",
+      "motion_prompt": "Slow tracking shot parallel to the orderly ring bands, small motion of separate ice particles, consistent Saturn ring geometry, no text.",
+      "generated_input_name": "saturn_rings_07.png"
+    },
+    {
+      "id": "08",
+      "image_filename": "saturn_rings_08.png",
+      "image_prompt": "Vertical 9:16 educational space documentary visualization of Saturn and its invisible magnetic field represented by faint elegant glowing arcs around the planet, scientifically inspired, rings clearly visible, no text.",
+      "motion_prompt": "Slow orbiting camera around Saturn with subtly luminous magnetic field arcs, smooth motion and stable composition, no text.",
+      "generated_input_name": "saturn_rings_08.png"
+    },
+    {
+      "id": "09",
+      "image_filename": "saturn_rings_09.png",
+      "image_prompt": "Vertical 9:16 artistic scientific visualization of tiny bright charged ice grains drifting from Saturn's inner rings along magnetic field paths toward the atmosphere, realistic planet, dramatic dark space, no labels.",
+      "motion_prompt": "Small glowing ice grains gently move along curved paths toward Saturn, soft cinematic camera drift, no sudden changes, no text.",
+      "generated_input_name": "saturn_rings_09.png"
+    },
+    {
+      "id": "10",
+      "image_filename": "saturn_rings_10.png",
+      "image_prompt": "Vertical 9:16 atmospheric close-up near golden clouds of Saturn, faint shimmering icy particles falling from distant rings into high atmosphere, cinematic scientifically inspired illustration, no text.",
+      "motion_prompt": "Camera slowly descends through faint streaks of icy particles above Saturn's upper atmosphere, realistic depth, no text.",
+      "generated_input_name": "saturn_rings_10.png"
+    },
+    {
+      "id": "11",
+      "image_filename": "saturn_rings_11.png",
+      "image_prompt": "Vertical 9:16 dramatic realistic astronomy documentary still of Saturn's northern hemisphere with delicate atmospheric glow beneath magnificent rings, moody sunlight, star field, no labels.",
+      "motion_prompt": "Slow camera push toward Saturn's glowing upper atmosphere, consistent rings and golden clouds, no text.",
+      "generated_input_name": "saturn_rings_11.png"
+    },
+    {
+      "id": "12",
+      "image_filename": "saturn_rings_12.png",
+      "image_prompt": "Vertical 9:16 realistic historical spacecraft documentary image with a small Cassini-style deep-space probe silhouetted against Saturn's vast icy rings, accurate space setting, no logos or text.",
+      "motion_prompt": "Camera follows a small deep-space probe gliding past Saturn's rings, smooth steady movement, no morphing, no text.",
+      "generated_input_name": "saturn_rings_12.png"
+    },
+    {
+      "id": "13",
+      "image_filename": "saturn_rings_13.png",
+      "image_prompt": "Vertical 9:16 scientifically inspired far-future conceptual image of Saturn with much fainter thinner remaining rings, same golden planet, deep black space, realistic documentary style, no text.",
+      "motion_prompt": "Quiet slow cinematic pullback from Saturn with faint rings, a subtle gradual widening of the frame, no text.",
+      "generated_input_name": "saturn_rings_13.png"
+    },
+    {
+      "id": "14",
+      "image_filename": "saturn_rings_14.png",
+      "image_prompt": "Vertical 9:16 majestic photorealistic Saturn beauty shot, sharply detailed wide icy ring system with ring shadow on golden planet, rings occupy most of frame, clean dark space, no text.",
+      "motion_prompt": "Beautiful slow sideways spacecraft movement across Saturn and its detailed ring system, stable cinematic perspective, no text.",
+      "generated_input_name": "saturn_rings_14.png"
+    }
+  ]
+}
